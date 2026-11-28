@@ -1,41 +1,36 @@
-### Hi, I'm Church Zheng 👋
+### Hi, I'm Church Zheng（郑成浩）👋
 
-大三在读（2028 届），方向是 **AI Agent 的应用与平台工程**。
+计算机科学与技术本科在读（**2028 届**），专注 **AI Agent 应用与全栈 AI 产研**。
 
-我关心的问题大多在模型之外：工具调用失败了怎么恢复、上下文超了怎么裁、
-什么操作该让用户确认、以及怎么评测一个 Agent 到底行不行。
-平时用 AI 编码代理当主力开发环境——**并且不止于使用，还给它们写插件扩展能力边界**。
+日常高强度使用 **Antigravity、Codex、Grok Bot、DeepSeek Harness（DSH）** 等 AI Agent 工具进行从需求拆解、`DESIGN.md` 视觉规范到前后端/桌面端完整交付的 Vibe Coding 实践——**并且不止于使用，还自研插件生态与多 Agent 统一控制中心**。
 
 ---
 
-#### 🔭 在做的东西
+#### 🚀 核心开源 AI 作品（含在线 Demo 与桌面安装包）
 
-| 项目 | 一句话 | 技术栈 |
-|---|---|---|
-| **[paopao](https://github.com/xsnj-9527/paopao)** | 安卓原生 **AI Agent Harness** —— 自研「模型 → 工具调用 → 执行 → 上下文回填」循环，含手写 SSE 流式解析、JSON Schema 工具注册中心、Token 预算与滚动摘要、记忆抽取。57 个 Kotlin 文件 / 约 7,600 行 / 18 个 Compose 界面 | Kotlin · Compose · Hilt · Room · OkHttp |
-| **[dsh-global-plugins](https://github.com/xsnj-9527/dsh-global-plugins)** | 给 AI 编码代理写的三个用户级插件。其中上传器把「五层嵌套命令、单次 280 秒、超时后状态未知导致反复重试」的手工流程，收敛成**一条幂等命令**，并用结构化收尾协议保证「重跑绝对安全」 | Node.js · 策略 + 技能 + 脚本 |
-| **[cyber-bazi](https://github.com/xsnj-9527/cyber-bazi)** | 赛博算命：八字排盘、本命炁由日主强弱完整推导、炼炁修真登仙系统 | JavaScript · 纯前端 |
-| **[VerveDoPlus](https://github.com/xsnj-9527/VerveDoPlus)** | VerveDo 第三方增强分支：自定义字号体系与桌面小组件（GPL-3.0） | Kotlin · Compose · Glance |
-
-**没放上来的两个**：给 DeepSeek Harness 写的宿主插件（Word / PDF 文档工具，核心约 3,000 行——docx 包不引任何运行期依赖，ZIP 容器用 `node:zlib` 自研，未修改的包内分片逐字节透传以保证改完格式不乱）；以及《饥荒联机版》创意工坊上线的三个 Lua 模组（累计 6,800+ 行，含自建的 DST API 桩件测试台架）。
+| 项目 | 一句话简介 | 体验 / 产物 | 技术栈 |
+| :--- | :--- | :--- | :--- |
+| **[Field Agent](https://github.com/xsnj-9527/field-agent)** | 基于 DeepSeek Harness (`@deepseek-ai/cordis`) 微内核的桌面端软件工程智能体工作台（8 大插件 · Worktree 隔离 · 三级沙箱审批 · Hunk Diff · 内置小米模型预设） | [Windows EXE](https://github.com/xsnj-9527/field-agent/releases/latest) | TypeScript · React 19 · Express · Electron · Cordis |
+| **[Lumina Reader](https://github.com/xsnj-9527/lumina-reader)** | 极简专注的本地文档阅读与低侵扰 AI 伴读应用（零向量库 BM25 + 中文双字 n-gram 混合检索，20/20 命中、省 70.8% 上下文，内置小米 MiMo 路由预设） | [**在线 Web 体验**](https://xsnj-9527.github.io/lumina-reader/) · [桌面端](https://github.com/xsnj-9527/lumina-reader/releases/latest) | React 19 · TypeScript · Tailwind v4 · Tauri v2 · IndexedDB |
+| **[Agent Control Center](https://github.com/xsnj-9527/agent-control-center)** | 面向 **Codex / Claude Code / OpenCode / DSH** 的 Windows 统一桌面控制中心，覆盖受控任务调度、权限单次审批与纳币精度 USD/CNY 本地成本台账 | [Windows EXE](https://github.com/xsnj-9527/agent-control-center/releases/latest) | Electron · Node.js · SQLite · 多协议 IPC |
+| **[dsh-claude-plugins](https://github.com/xsnj-9527/dsh-claude-plugins)** | 零运行期依赖的 42 工具 DSH 工作流三件套：无限画布白板（13 工具）、支持 110 个 Excel 函数与原生图表 xlsx 导出的表格（16 工具）、SQL 可追溯认证看板（13 工具） | [源码与文档](https://github.com/xsnj-9527/dsh-claude-plugins) | Node.js ESM · Canvas/SVG · OOXML · SQLite |
 
 ---
 
-#### 🛠 技术栈
+#### 📸 作品实机预览
 
-- **语言**：Kotlin / Java · TypeScript / JavaScript (Node.js ESM) · Lua · Python
-- **AI Agent**：Function Calling / Tool Use 全链路实现 · ReAct 循环编排 · 上下文预算与滚动摘要 · 记忆抽取与注入 · MCP · SSE 流式解析 · Prompt 工程与结构化输出
-- **客户端**：Jetpack Compose · Room · Hilt · WorkManager · OkHttp · Android Keystore
-- **工程素养**：Git 分支与提交规范 · 桩件测试与回归验证 · 原子写与幂等重试协议 · 沙箱路径策略 · 技术设计文档撰写
+| Field Agent · 微内核工程智能体工作台 | Lumina Reader · 低侵扰 AI 伴读（[在线体验](https://xsnj-9527.github.io/lumina-reader/)） |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/xsnj-9527/field-agent/main/docs/screenshots/01-workbench-main.png" alt="Field Agent" width="420" /> | <img src="https://raw.githubusercontent.com/xsnj-9527/lumina-reader/main/docs/screenshots/02-reader-light-ai.png" alt="Lumina Reader" width="420" /> |
+
+| Agent Control Center · 四大 Coding Agent 控制中心 | dsh-claude-plugins · 白板 / 表格 / 可追溯数据看板 |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/xsnj-9527/agent-control-center/main/docs/screenshots/01-overview-agents.png" alt="Agent Control Center" width="420" /> | <img src="https://raw.githubusercontent.com/xsnj-9527/dsh-claude-plugins/main/docs/screenshots/03-data-dashboard.png" alt="DSH Data Dashboard" width="420" /> |
 
 ---
 
-#### 📌 一点工作方法
+#### 🛠 技术与工具栈
 
-> 模糊需求 → 拆成可验证的任务 → 交给代理批量实现 → **逐行审读产出并做回归验证** → 用测试台架兜底。
-
-上面几个项目的每一行代码，我都能讲清设计取舍和踩过的坑。
-
-<!-- 想加联系方式的话，在这里补一行，例如：
-📮 your-email@example.com
--->
+- **AI 工具与 Vibe Coding**：Antigravity · Codex · Grok Bot · DeepSeek Harness（DSH）· Claude Code · OpenCode · Cursor
+- **Agent 与应用工程**：Tool Calling / MCP Server · Prompt 与工作流编排 · 上下文预算控本 · 本地 BM25 混合检索 · Badcase 拆解与自动化评测
+- **开发语言与跨端交付**：TypeScript / JavaScript（React 19 · Vite · Node.js · Express · Tailwind CSS）· Python · SQLite / IndexedDB · Electron · Tauri v2 · Git Worktree · Google Labs `DESIGN.md`
