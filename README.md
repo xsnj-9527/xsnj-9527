@@ -1,4 +1,4 @@
-### Hi, I'm Church Zheng（郑成浩）👋
+### Hi, I'm Church Zheng👋
 
 计算机科学与技术本科在读（**2028 届**），专注 **AI Agent 应用与全栈 AI 产研**。
 
